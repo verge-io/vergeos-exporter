@@ -247,7 +247,7 @@ This self-contained environment automatically retrieves the tagged binary releas
 
 ### Prerequisites
 
-- Go 1.23 or higher
+- Go 1.25 or higher
 - Access to a VergeOS instance
 
 ### Building
