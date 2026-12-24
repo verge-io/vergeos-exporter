@@ -2,6 +2,8 @@ module vergeos-exporter
 
 go 1.25.0
 
+toolchain go1.27.5
+
 require (
 	github.com/joho/godotenv v1.5.1
 	github.com/prometheus/client_golang v1.20.5
