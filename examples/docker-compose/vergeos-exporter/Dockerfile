@@ -7,7 +7,7 @@
 ARG VER=2.0.0
 ARG ARCH=x86_64
 
-FROM alpine:3.23.3 AS fetch
+FROM alpine:3.23.8 AS fetch
 ARG VER ARCH
 RUN apk add --no-cache curl tar
 WORKDIR /tmp
